@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canvas Gamer Experience</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <header class="navbar">
+    <div class="logo">CANVAS.JS</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#conceito">Conceito</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#pratica">Prática</a>
+      <a href="#final">Final</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <span class="tag">FRONT-END EXPERIENCE</span>
+
+      <h1>CANVAS</h1>
+
+      <p>
+        A tecnologia que transformou a web em uma plataforma
+        de jogos, animações e experiências visuais futuristas.
+      </p>
+
+      <button>START EXPERIENCE</button>
+
+    </div>
+
+  </section>
+
+  <!-- CONCEITO -->
+  <section class="section" id="conceito">
+
+    <h2 class="section-title">OS PILARES DO FRONT-END</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>CANVAS</h3>
+        <p>
+          Renderização gráfica em tempo real
+          para jogos e animações.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>ASYNC</h3>
+        <p>
+          Atualizações dinâmicas sem recarregar
+          a página.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>WEB STORAGE</h3>
+        <p>
+          Armazena informações no navegador
+          do usuário.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DOM VS PIXELS -->
+  <section class="battle">
+
+    <div class="battle-card">
+      <h2>HTML DOM</h2>
+      <p>
+        Interface declarativa baseada em elementos.
+      </p>
+
+      <div class="power">
+        <div class="power-fill html"></div>
+      </div>
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="battle-card">
+      <h2>CANVAS API</h2>
+      <p>
+        Controle total sobre pixels e renderização.
+      </p>
+
+      <div class="power">
+        <div class="power-fill canvas-power"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- JOGOS -->
+  <section class="section" id="jogos">
+
+    <h2 class="section-title">JOGOS NA WEB</h2>
+
+    <div class="games">
+
+      <div class="game-card">
+        <span>⚡</span>
+        <h3>PHASER.JS</h3>
+        <p>Framework gamer para jogos 2D.</p>
+      </div>
+
+      <div class="game-card">
+        <span>🚀</span>
+        <h3>THREE.JS</h3>
+        <p>Experiências 3D incríveis.</p>
+      </div>
+
+      <div class="game-card">
+        <span>🎮</span>
+        <h3>AGAR.IO</h3>
+        <p>Canvas rodando milhares de elementos.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRÁTICA -->
+  <section class="editor-section" id="pratica">
+
+    <div class="editor">
+
+      <div class="editor-top">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+<pre>
+const ctx = canvas.getContext('2d');
+
+ctx.fillStyle = '#00ffff';
+
+ctx.fillRect(50, 50, 200, 100);
+</pre>
+
+    </div>
+
+    <div class="live-box">
+      <div class="live-square"></div>
+    </div>
+
+  </section>
+
+  <!-- FINAL -->
+  <section class="final-section" id="final">
+
+    <h2>THE KING OF FRONT-END</h2>
+
+    <p>
+      O Canvas revolucionou a experiência visual da web.
+    </p>
+
+    <button>VOTAR NO GRUPO CANVAS</button>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
